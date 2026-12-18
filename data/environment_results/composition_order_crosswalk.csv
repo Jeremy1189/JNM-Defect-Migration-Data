@@ -1,0 +1,12 @@
+family,window,ordering_class,paths,parents
+interstitial,high,enriched,40,10
+interstitial,high,not_resolved,27,6
+interstitial,intermediate,enriched,16,3
+interstitial,intermediate,not_resolved,31,7
+interstitial,low,not_resolved,56,11
+vacancy,high,enriched,200,10
+vacancy,high,not_resolved,65,6
+vacancy,high,unmapped,3,1
+vacancy,intermediate,enriched,60,3
+vacancy,intermediate,not_resolved,115,6
+vacancy,low,not_resolved,214,11
